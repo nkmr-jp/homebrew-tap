@@ -1,6 +1,6 @@
 cask "prompt-line" do
-  version "0.45.0"
-  sha256 "ccd4ecbcd7ee0495f638bda8db743e91c32f26fbb7b7eb50867e9229dce636d7"
+  version "0.45.1"
+  sha256 "c1b9d2d0c682ce0f627add80e9c82db7ccc9b79f026c8d3ac1d44d49023a61c5"
 
   url "https://github.com/nkmr-jp/prompt-line/releases/download/prompt-line-v#{version}/Prompt-Line-#{version}-arm64.dmg"
   name "Prompt Line"
